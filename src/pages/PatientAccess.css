@@ -1,0 +1,74 @@
+.access-page {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #eef5ff, #ffffff);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.access-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.access-header h1 {
+  font-size: 38px;
+  color: #0a3d62;
+}
+
+.access-header p {
+  color: #555;
+  font-size: 16px;
+}
+
+.access-cards {
+  display: flex;
+  gap: 40px;
+}
+
+.access-card {
+  width: 320px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.access-card:hover {
+  transform: translateY(-10px);
+}
+
+.access-card h2 {
+  color: #0a3d62;
+  margin-bottom: 10px;
+}
+
+.access-card p {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.access-card button {
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: none;
+  background: #0a3d62;
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.access-card button:hover {
+  background: #082f4a;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .access-cards {
+    flex-direction: column;
+  }
+}
